@@ -92,13 +92,13 @@ Each team independently developed their module and ensured seamless integration 
 | Name | Contribution | Email |
 |------|-------------|-------|
 | Jatin | Student Management (CRUD) | jatinbaheti07@gmail.com |
-| Nithisha | Intake Management & Seat Logic | nithishabollena26@gmail.com |
+| Iva Tripathi | Intake Management & Seat Logic | ivatripathi9@gmail.com |
 | Sunil | Enrollment & Course–Intake Mapping | sunilnellapally@gmail.com |
 | Prajakta | Location Management & Validation | bugadeprajakta26@gmail.com|
 
 ### Individual Contributions
 - **Jatin:** Student Management (Add, Edit, View, Delete)  
-- **Nithisha:** Intake Management with seat allocation & OPEN/CLOSED logic  
+- **Iva:** Intake Management with seat allocation & OPEN/CLOSED logic  
 - **Sunil:** Student Enrollment & course–intake mapping  
 - **Prajakta:** Location Management with validations  
 
